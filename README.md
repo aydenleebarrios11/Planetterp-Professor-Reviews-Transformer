@@ -2,7 +2,7 @@
 
 Can a model infer a student’s star rating from their review? I collected 1,390 reviews of five University of Maryland computer science professors through the PlanetTerp API and fine-tuned BERT to predict ratings from 1 to 5 stars.
 
-[Open in Colab](https://colab.research.google.com/github/aydenleebarrios11/Planetterp-Professor-Reviews-Transformer/blob/main/PlanetTerp.ipynb) · [Project report](Professor%20Review%20Transformer%20%281%29.pdf) · [Original Python script](Professor_Reviews_Transformer.py)
+[View saved results](PlanetTerp.ipynb) · [Open in Colab](https://colab.research.google.com/github/aydenleebarrios11/Planetterp-Professor-Reviews-Transformer/blob/main/PlanetTerp.ipynb) · [Project report](Professor%20Review%20Transformer%20%281%29.pdf) · [Original Python script](Professor_Reviews_Transformer.py)
 
 ## Results
 
@@ -35,6 +35,6 @@ I removed empty and duplicate reviews, then split by review into training (85%),
 
 ## Run the notebook
 
-1. Open the Colab link above and run the first two code cells on CPU to see the historical results and confusion matrix.
+1. Open the saved notebook to read the executed results and confusion matrix. To reproduce them, open in Colab and run the first two code cells on CPU.
 2. To train on current reviews, select a GPU runtime and run the remaining cells. They fetch the reviews, compute a baseline, train BERT and display sample predictions.
 3. The notebook follows the final report’s five-epoch configuration. The original script uses four epochs. The live API can return a different set of reviews over time.
